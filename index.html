@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reddit Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Reddit</div>
+      <input type="text" placeholder="Search Reddit" />
+      <div class="login">Log In</div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <h3>Subreddits</h3>
+        <ul>
+          <li>r/technology</li>
+          <li>r/funny</li>
+          <li>r/science</li>
+          <li>r/gaming</li>
+          <li>r/AskReddit</li>
+        </ul>
+      </aside>
+
+      <main class="feed">
+        <div class="post">
+          <div class="votes">
+            <button onclick="upvote(this)">▲</button>
+            <span class="vote-count">10</span>
+            <button onclick="downvote(this)">▼</button>
+          </div>
+          <div class="content">
+            <h2>Example Post Title</h2>
+            <p>This is an example post content. Welcome to our Reddit clone!</p>
+          </div>
+        </div>
+
+        <div class="post">
+          <div class="votes">
+            <button onclick="upvote(this)">▲</button>
+            <span class="vote-count">5</span>
+            <button onclick="downvote(this)">▼</button>
+          </div>
+          <div class="content">
+            <h2>Another Post</h2>
+            <p>This is another sample post, demonstrating layout and voting.</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
